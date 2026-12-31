@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "#ocean_world:smallkupol",
+      "required": false
+    },
+    {
+      "id": "#ocean_world:midkupol",
+      "required": false
+    },
+    {
+      "id": "#ocean_world:bigkupol",
+      "required": false
+    }
+  ]
+}

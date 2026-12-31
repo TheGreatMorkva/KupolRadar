@@ -1,0 +1,23 @@
+{
+  "block.kupolradar.radar_panel": "Dome Radar Panel",
+  "message.kupolradar.done": "Radar at %s %s %s finished searching. Open the panel.",
+  "gui.kupolradar.title": "Dome Radar",
+  "gui.kupolradar.broken": "Structure is incomplete",
+  "gui.kupolradar.searching": "Searching: %s",
+  "gui.kupolradar.finishing": "Refining signal...",
+  "gui.kupolradar.stasis": "Stasis: %s",
+  "gui.kupolradar.report": "Result ready",
+  "gui.kupolradar.nothing": "No new domes found nearby",
+  "gui.kupolradar.new": "Found: %s",
+  "gui.kupolradar.records": "Discovered domes: %s",
+  "gui.kupolradar.empty": "Nothing found yet",
+  "gui.kupolradar.dome": "%s, %sx%sx%s (WxHxL)",
+  "gui.kupolradar.copy": "Copy coordinates",
+  "gui.kupolradar.type.small": "Small",
+  "gui.kupolradar.type.mid": "Medium",
+  "gui.kupolradar.type.big": "Large",
+  "gui.kupolradar.type.unknown": "Dome",
+  "gui.kupolradar.type.city": "City",
+  "command.kupolradar.city.on": "Radars are now searching for the city",
+  "command.kupolradar.city.off": "City search disabled"
+}

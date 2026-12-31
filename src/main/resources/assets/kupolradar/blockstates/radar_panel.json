@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "kupolradar:block/radar_panel"
+    }
+  }
+}

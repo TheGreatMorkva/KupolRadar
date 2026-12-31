@@ -1,0 +1,23 @@
+{
+  "block.kupolradar.radar_panel": "Панель радара куполов",
+  "message.kupolradar.done": "Радар на %s %s %s закончил поиск. Откройте панель.",
+  "gui.kupolradar.title": "Радар куполов",
+  "gui.kupolradar.broken": "Конструкция не собрана",
+  "gui.kupolradar.searching": "Идёт поиск: %s",
+  "gui.kupolradar.finishing": "Уточняем сигнал...",
+  "gui.kupolradar.stasis": "Стазис: %s",
+  "gui.kupolradar.report": "Есть результат",
+  "gui.kupolradar.nothing": "Поблизости новых куполов не обнаружено",
+  "gui.kupolradar.new": "Найден: %s",
+  "gui.kupolradar.records": "Обнаруженные купола: %s",
+  "gui.kupolradar.empty": "Пока ничего не найдено",
+  "gui.kupolradar.dome": "%s, %s×%s×%s (Ш×В×Д)",
+  "gui.kupolradar.copy": "Копировать координаты",
+  "gui.kupolradar.type.small": "Малый",
+  "gui.kupolradar.type.mid": "Средний",
+  "gui.kupolradar.type.big": "Большой",
+  "gui.kupolradar.type.unknown": "Купол",
+  "gui.kupolradar.type.city": "Город",
+  "command.kupolradar.city.on": "Радары начинают поиск города",
+  "command.kupolradar.city.off": "Поиск города выключен"
+}
