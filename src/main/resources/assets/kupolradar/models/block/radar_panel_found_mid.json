@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "kupolradar:block/radar_found_mid",
+    "side": "minecraft:block/copper_block",
+    "top": "minecraft:block/copper_block"
+  }
+}

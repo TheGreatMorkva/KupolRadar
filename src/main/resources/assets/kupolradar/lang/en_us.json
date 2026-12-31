@@ -19,5 +19,6 @@
   "gui.kupolradar.type.unknown": "Dome",
   "gui.kupolradar.type.city": "City",
   "command.kupolradar.city.on": "Radars are now searching for the city",
-  "command.kupolradar.city.off": "City search disabled"
+  "command.kupolradar.city.off": "City search disabled",
+  "subtitles.kupolradar.radar_loop": "Radar searching"
 }

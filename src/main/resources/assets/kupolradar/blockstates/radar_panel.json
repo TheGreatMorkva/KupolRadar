@@ -1,7 +1,79 @@
 {
   "variants": {
-    "": {
-      "model": "kupolradar:block/radar_panel"
+    "facing=north,screen=off": {
+      "model": "kupolradar:block/radar_panel_off"
+    },
+    "facing=east,screen=off": {
+      "model": "kupolradar:block/radar_panel_off",
+      "y": 90
+    },
+    "facing=south,screen=off": {
+      "model": "kupolradar:block/radar_panel_off",
+      "y": 180
+    },
+    "facing=west,screen=off": {
+      "model": "kupolradar:block/radar_panel_off",
+      "y": 270
+    },
+    "facing=north,screen=searching": {
+      "model": "kupolradar:block/radar_panel_searching"
+    },
+    "facing=east,screen=searching": {
+      "model": "kupolradar:block/radar_panel_searching",
+      "y": 90
+    },
+    "facing=south,screen=searching": {
+      "model": "kupolradar:block/radar_panel_searching",
+      "y": 180
+    },
+    "facing=west,screen=searching": {
+      "model": "kupolradar:block/radar_panel_searching",
+      "y": 270
+    },
+    "facing=north,screen=found_small": {
+      "model": "kupolradar:block/radar_panel_found_small"
+    },
+    "facing=east,screen=found_small": {
+      "model": "kupolradar:block/radar_panel_found_small",
+      "y": 90
+    },
+    "facing=south,screen=found_small": {
+      "model": "kupolradar:block/radar_panel_found_small",
+      "y": 180
+    },
+    "facing=west,screen=found_small": {
+      "model": "kupolradar:block/radar_panel_found_small",
+      "y": 270
+    },
+    "facing=north,screen=found_mid": {
+      "model": "kupolradar:block/radar_panel_found_mid"
+    },
+    "facing=east,screen=found_mid": {
+      "model": "kupolradar:block/radar_panel_found_mid",
+      "y": 90
+    },
+    "facing=south,screen=found_mid": {
+      "model": "kupolradar:block/radar_panel_found_mid",
+      "y": 180
+    },
+    "facing=west,screen=found_mid": {
+      "model": "kupolradar:block/radar_panel_found_mid",
+      "y": 270
+    },
+    "facing=north,screen=found_big": {
+      "model": "kupolradar:block/radar_panel_found_big"
+    },
+    "facing=east,screen=found_big": {
+      "model": "kupolradar:block/radar_panel_found_big",
+      "y": 90
+    },
+    "facing=south,screen=found_big": {
+      "model": "kupolradar:block/radar_panel_found_big",
+      "y": 180
+    },
+    "facing=west,screen=found_big": {
+      "model": "kupolradar:block/radar_panel_found_big",
+      "y": 270
     }
   }
 }

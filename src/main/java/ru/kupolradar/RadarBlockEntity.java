@@ -62,9 +62,34 @@ public class RadarBlockEntity extends BlockEntity {
         return Stage.SEARCHING;
     }
 
+    private void updateScreen(ServerLevel level, RadarData data, Stage stage) {
+        PanelScreen screen = switch (stage) {
+            case SEARCHING -> PanelScreen.SEARCHING;
+            case REPORT -> found(data.report(radarKey(level)));
+            case BROKEN, STASIS -> PanelScreen.OFF;
+        };
+        BlockState state = getBlockState();
+        if (state.getValue(RadarPanelBlock.SCREEN) != screen) {
+            level.setBlock(worldPosition, state.setValue(RadarPanelBlock.SCREEN, screen), Block.UPDATE_CLIENTS);
+        }
+    }
+
+    /** Значок по размеру купола; город показывается как большой. */
+    private static PanelScreen found(CompoundTag report) {
+        if (report.isEmpty()) {
+            return PanelScreen.OFF;
+        }
+        return switch (DomeRecord.load(report).type()) {
+            case "small" -> PanelScreen.FOUND_SMALL;
+            case "mid" -> PanelScreen.FOUND_MID;
+            default -> PanelScreen.FOUND_BIG;
+        };
+    }
+
     public void serverTick(ServerLevel level) {
         RadarData data = RadarData.get(level.getServer());
         Stage stage = stage(level, data);
+        updateScreen(level, data, stage);
         if (stage != Stage.SEARCHING) {
             if (progress != 0 || search != null) {
                 progress = 0;

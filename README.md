@@ -15,7 +15,7 @@
 jar кладётся в `mods` и на сервер, и клиентам. Датапак остаётся как был.
 
 ## Конструкция (сверху вниз)
-громоотвод, громоотвод, панель радара, медный блок (любое окисление, можно вощёный)
+громоотвод, громоотвод, панель радара (экраном к вам), медный блок (любое окисление, можно вощёный)
 
 Крафт панели: `CGC / RLR / CCC` (C - медный слиток, G - стекло, R - редстоун, L - лазуритовый блок).
 
@@ -33,7 +33,8 @@ jar кладётся в `mods` и на сервер, и клиентам. Дат
 - Поиск идёт, только пока чанк радара загружен.
 
 ## Настройка
+- Звук поиска: `assets/kupolradar/sounds/radar_loop.ogg`; громкость - `VOLUME` в `client/RadarSound.java`, слышимость 16 блоков (`sounds.json`).
 - Какие структуры считать куполами: `data/kupolradar/tags/worldgen/structure/domes.json`
-- Текстура панели: `assets/kupolradar/models/block/radar_panel.json`
+- Текстуры экрана: `assets/kupolradar/textures/block/` (скорость анимации в `radar_searching.png.mcmeta`)
 - Время поиска и стазиса: `RadarBlockEntity.java` (SEARCH_TICKS, STASIS_TICKS)
 - Размеры куполов зашиты в `DomeSearch.shape()`: при изменении nbt их нужно обновить.

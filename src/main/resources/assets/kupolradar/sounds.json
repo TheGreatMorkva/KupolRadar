@@ -1,0 +1,11 @@
+{
+  "radar_loop": {
+    "subtitle": "subtitles.kupolradar.radar_loop",
+    "sounds": [
+      {
+        "name": "kupolradar:radar_loop",
+        "attenuation_distance": 16
+      }
+    ]
+  }
+}

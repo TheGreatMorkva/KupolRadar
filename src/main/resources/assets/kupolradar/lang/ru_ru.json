@@ -19,5 +19,6 @@
   "gui.kupolradar.type.unknown": "Купол",
   "gui.kupolradar.type.city": "Город",
   "command.kupolradar.city.on": "Радары начинают поиск города",
-  "command.kupolradar.city.off": "Поиск города выключен"
+  "command.kupolradar.city.off": "Поиск города выключен",
+  "subtitles.kupolradar.radar_loop": "Радар ищет купол"
 }
